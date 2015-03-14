@@ -16,4 +16,4 @@ And after you click it you will be able to choose your tags:
 
 ![](http://i.imgur.com/ydiQX4l.png)
 
- and then proceed to send user a PM or leave a comment by pressing one of the buttons bellow. That's it! the script will send a comment/message for you!
+ and then proceed to send the bot a PM or leave a comment by pressing one of the buttons bellow. That's it! the script will send a comment/message for you!
