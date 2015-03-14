@@ -8,12 +8,12 @@ If you are using firefox you need [greasemonkey](https://addons.mozilla.org/en-u
 
 After that you need to click this link: [hfy_tag_script.user.js](https://github.com/tag-bot/redditbot/raw/master/hfy_tag_script.user.js) and your browser should prompt you to install it.
 
-When you do you will start to see additional tag after a story: 
+When you do you will start to see additional link "tag" after a story: 
 
-![](https://www.uploady.com/download/~FYClExVtZE/umVbTyIaqt~J8b2v)
+![](http://i.imgur.com/zPv3RB0.png)
 
 And after you click it you will be able to choose your tags:
 
-![](https://www.uploady.com/download/yT4tj1UcVPm/nGnIu3pZkIi0FqmQ)
+![](http://i.imgur.com/ydiQX4l.png)
 
  and then proceed to send user a PM or leave a comment by pressing one of the buttons bellow. That's it! the script will send a comment/message for you!
