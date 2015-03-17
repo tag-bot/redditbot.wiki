@@ -6,7 +6,7 @@ If you are a chrome user you will need to install [tempermonkey](https://chrome.
 
 If you are using firefox you need [greasemonkey](https://addons.mozilla.org/en-us/firefox/addon/greasemonkey/) plugin.
 
-After that you need to click this link: [hfy_tag_script.user.js](https://github.com/tag-bot/redditbot/raw/latest/hfy_tag_script.user.js) and your browser should prompt you to install it.
+After that you need to click this link: [hfy_tag_script.user.js](https://github.com/tag-bot/redditbot/raw/master/hfy_tag_script.user.js) and your browser should prompt you to install it.
 
 When you do you will start to see additional link "tag" after a story: 
 
